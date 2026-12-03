@@ -1,0 +1,26 @@
+name: "Feature Request / 功能建议"
+description: "Suggest a new feature or improvement / 提交新功能想法或体验优化建议"
+title: "[Feature] "
+labels: ["enhancement", "android", "needs-triage"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Summary & Motivation / 建议背景与目标"
+      description: "What problem would this solve or what experience would it improve? / 希望解决什么痛点或改善什么体验？"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed Solution / 期望方案"
+      description: "Describe how you envision this feature working / 请描述你期望的交互方式或功能设计"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional Context / 补充说明"
+      description: "Mockups, examples, or references (optional) / 参考图、示例或其他补充信息（选填）"
